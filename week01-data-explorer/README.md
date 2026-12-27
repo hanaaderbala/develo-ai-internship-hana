@@ -27,6 +27,22 @@ The dataset contains 1,000 student records and 8 columns.
 
 ## How to Run
 
+### Option 1: Quick Start with Sample Data
+
+A small synthetic sample dataset (`sample.csv`) is included
+in the repository for quick testing without downloading
+the original dataset.
+
+From the repository root, run:
+
+```bash
+cd week01-data-explorer
+uv sync
+uv run explore sample.csv
+```
+
+### Option 2: Run with the Full Dataset
+
 Download the dataset from Kaggle, extract the CSV file,
 and save it as `data.csv` inside `week01-data-explorer`.
 
