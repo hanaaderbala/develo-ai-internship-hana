@@ -3,6 +3,25 @@ name = "develo-ai-internship-hana"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "matplotlib>=3.11.2",
     "openai>=3.71.0",
+    "pandas>=3.1.2",
     "python-dotenv>=1.2.4",
+    "seaborn>=0.13.2",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+[project.scripts]
+explore = "explore:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "week01-data-explorer"}
+py-modules = ["explore"]
