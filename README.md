@@ -10,7 +10,7 @@ This repository documents my learning journey and hands-on projects during the D
 
 | Week | Project | Status |
 |---|---|---|
-| 01 | Data Explorer CLI | Pending |
+| 01 | Data Explorer CLI | completed |
 | 02 | Classic Machine Learning | Pending |
 | 03 | Micrograd | Pending |
 | 04 | Tiny GPT | Pending |

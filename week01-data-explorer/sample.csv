@@ -1,0 +1,9 @@
+gender,race/ethnicity,parental level of education,lunch,test preparation course,math score,reading score,writing score
+female,group B,bachelor's degree,standard,completed,72,85,80
+male,group C,some college,standard,none,65,70,68
+female,group A,high school,free/reduced,none,55,60,62
+male,group D,associate's degree,standard,completed,90,88,92
+female,group E,master's degree,standard,completed,95,96,98
+male,group B,high school,free/reduced,none,48,52,50
+female,group C,some college,standard,completed,78,82,85
+male,group A,bachelor's degree,standard,none,70,65,67
